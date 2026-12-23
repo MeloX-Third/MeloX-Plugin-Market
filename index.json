@@ -111,5 +111,17 @@
       "source": "https://github.com/MeloX-Third/melox-youtube-music/tree/fafa7e8239968c46419d0473cd16f33356d32928",
       "icon": "builtin:youtube-music"
     }
+  ],
+  "extensions": [
+    {
+      "id": "studio.lladlam.melox-unm-resolver",
+      "project": "unm-resolver",
+      "name": "MeloX UNM Resolver",
+      "version": "1.0.0",
+      "sha256": "802f9a972e46761d65a8998916481dc4ca729af20167bd21dee2b0094c944f0f",
+      "bytes": 2070,
+      "note": "第三方回退解析插件",
+      "source": "https://github.com/MeloX-Third/melox-unm-resolver/tree/5c56b2d5e923d6d65991e6a807443a3c08c61d44"
+    }
   ]
 }

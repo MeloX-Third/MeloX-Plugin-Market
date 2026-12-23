@@ -28,7 +28,7 @@ def version(value):
 
 
 def update(row):
-    slug = row["id"].removeprefix("org.melox.")
+    slug = row.get("project", row["id"].removeprefix("org.melox."))
     if not re.fullmatch("[a-z0-9-]{1,60}", slug):
         raise ValueError("invalid repository")
     repo = "MeloX-Third/melox-" + slug
@@ -72,7 +72,7 @@ def update(row):
 if __name__ == "__main__":
     index = json.loads(path.read_text(encoding="utf8"))
     failed = False
-    for entry in index["plugins"]:
+    for entry in index["plugins"] + index.get("extensions", []):
         try:
             update(entry)
         except Exception as error:

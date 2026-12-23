@@ -6,12 +6,17 @@ from zipfile import ZipFile
 
 root = Path(__file__).parent
 index = json.loads((root / "index.json").read_text(encoding="utf8"))
-if index["schema"] != 1 or not 1 <= len(index["plugins"]) <= 100:
+entries = index["plugins"] + index.get("extensions", [])
+if index["schema"] != 1 or not 1 <= len(entries) <= 100:
     raise ValueError("Invalid index")
 seen = set()
-for item in index["plugins"]:
+for item in entries:
     key, digest = item["id"], item["sha256"]
-    if key in seen or not re.fullmatch(r"org\.melox\.[a-z0-9-]{1,60}", key) or not re.fullmatch("[a-f0-9]{64}", digest):
+    if item in index["plugins"] and not re.fullmatch(r"org\.melox\.[a-z0-9-]{1,60}", key):
+        raise ValueError(key)
+    if len(key) > 121 or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*(?:[.][a-z0-9]+(?:-[a-z0-9]+)*)+", key):
+        raise ValueError(key)
+    if key in seen or not re.fullmatch("[a-f0-9]{64}", digest):
         raise ValueError(key)
     seen.add(key)
     path = root / "packages" / (digest + ".melox-plugin")
@@ -25,8 +30,10 @@ for item in index["plugins"]:
             raise ValueError(key)
 print("Verified", len(seen), "packages")
 
-for item in index["plugins"]:
-    slug = item["id"].split(".")[-1]
+for item in entries:
+    slug = item.get("project", item["id"].removeprefix("org.melox."))
+    if not re.fullmatch("[a-z0-9-]{1,60}", slug):
+        raise ValueError("invalid project")
     if not re.fullmatch(r"https://github\.com/MeloX-Third/melox-" + slug + r"/tree/[a-f0-9]{40}", item["source"]):
         raise ValueError("invalid project source")
     icon = item.get("icon", "")
