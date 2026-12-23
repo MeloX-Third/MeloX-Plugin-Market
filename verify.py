@@ -24,3 +24,18 @@ for item in index["plugins"]:
         if manifest["apiVersion"] != 1 or any(manifest[k] != item[k] for k in ("id", "name", "version")):
             raise ValueError(key)
 print("Verified", len(seen), "packages")
+
+for item in index["plugins"]:
+    slug = item["id"].split(".")[-1]
+    if not re.fullmatch(r"https://github\.com/MeloX-Third/melox-" + slug + r"/tree/[a-f0-9]{40}", item["source"]):
+        raise ValueError("invalid project source")
+    icon = item.get("icon", "")
+    if not icon or icon == "builtin:" + slug:
+        continue
+    if not re.fullmatch(r"icons/[0-9a-f]{64}\.png", icon):
+        raise ValueError("invalid icon path")
+    image = (root / icon).read_bytes()
+    if (len(image) > 262144 or not image.startswith(b"\x89PNG\r\n\x1a\n") or
+            hashlib.sha256(image).hexdigest() != Path(icon).stem or
+            not 0 < int.from_bytes(image[16:20], "big") == int.from_bytes(image[20:24], "big") <= 1024):
+        raise ValueError("invalid icon")

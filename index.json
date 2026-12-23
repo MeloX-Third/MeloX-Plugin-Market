@@ -8,7 +8,8 @@
       "sha256": "3c7313099b6b984e98488bed3a362975d8b31983d4952ad6d3c50d44feb060ff",
       "bytes": 9732,
       "note": "部分网络需要先完成平台验证",
-      "source": "https://github.com/MeloX-Third/melox-bilibili/tree/190cebbef36d930fe353f24cad33b0f8222eb10e"
+      "source": "https://github.com/MeloX-Third/melox-bilibili/tree/190cebbef36d930fe353f24cad33b0f8222eb10e",
+      "icon": "builtin:bilibili"
     },
     {
       "id": "org.melox.jellyfin",
@@ -17,7 +18,8 @@
       "sha256": "a6eebe1a0f43dacf8be666df99986ab011a436d13e1997921ac34349e5a41228",
       "bytes": 6335,
       "note": "连接个人 Jellyfin 服务器",
-      "source": "https://github.com/MeloX-Third/melox-jellyfin/tree/089dbccecb695184db121b51f4b10636e2fc2ad1"
+      "source": "https://github.com/MeloX-Third/melox-jellyfin/tree/089dbccecb695184db121b51f4b10636e2fc2ad1",
+      "icon": "builtin:jellyfin"
     },
     {
       "id": "org.melox.kugou",
@@ -26,7 +28,8 @@
       "sha256": "1b7c16f4e8161b6beaa1f5c29e10ca45df8dde8c46f1815da7bac26e1c1326c6",
       "bytes": 26379,
       "note": "",
-      "source": "https://github.com/MeloX-Third/melox-kugou/tree/e9101d528de5e46789ac5e8e9cf68e895f3dc6e9"
+      "source": "https://github.com/MeloX-Third/melox-kugou/tree/e9101d528de5e46789ac5e8e9cf68e895f3dc6e9",
+      "icon": "builtin:kugou"
     },
     {
       "id": "org.melox.kugou-lite",
@@ -35,7 +38,8 @@
       "sha256": "c0402d412b7e996bfae9d53ef1557f7f303b6d9cdc927779086fee09f52cc2db",
       "bytes": 28422,
       "note": "",
-      "source": "https://github.com/MeloX-Third/melox-kugou-lite/tree/3236c90b6be42b8ee535f83cfbfb9ce36cd8bdd1"
+      "source": "https://github.com/MeloX-Third/melox-kugou-lite/tree/3236c90b6be42b8ee535f83cfbfb9ce36cd8bdd1",
+      "icon": "builtin:kugou-lite"
     },
     {
       "id": "org.melox.kuwo",
@@ -44,7 +48,8 @@
       "sha256": "1fba793b02b57d61f1e2b6860825faf6b0c13c9e3cb484191e5ec6a4df3b4f15",
       "bytes": 6791,
       "note": "",
-      "source": "https://github.com/MeloX-Third/melox-kuwo/tree/8b5946706c63996810cc9d8c8900a1390b68b3d3"
+      "source": "https://github.com/MeloX-Third/melox-kuwo/tree/8b5946706c63996810cc9d8c8900a1390b68b3d3",
+      "icon": "builtin:kuwo"
     },
     {
       "id": "org.melox.local",
@@ -53,7 +58,8 @@
       "sha256": "897ff5fc89fe30d63ebd6b45878c8fd8d6d7be3a6499ff337d05ace601914916",
       "bytes": 5041,
       "note": "扫描设备上的音乐文件",
-      "source": "https://github.com/MeloX-Third/melox-local/tree/1d5a10db6f63509383f8bbfb9442583560b31feb"
+      "source": "https://github.com/MeloX-Third/melox-local/tree/1d5a10db6f63509383f8bbfb9442583560b31feb",
+      "icon": "builtin:local"
     },
     {
       "id": "org.melox.netease",
@@ -62,7 +68,8 @@
       "sha256": "35377be08a2f6133c96e4b3097b5ae0cced89c585f888f2e3941c9906a093a5d",
       "bytes": 15726,
       "note": "",
-      "source": "https://github.com/MeloX-Third/melox-netease/tree/fbc46a56eb30af5d77e922f9dc98e4597f86e8bb"
+      "source": "https://github.com/MeloX-Third/melox-netease/tree/fbc46a56eb30af5d77e922f9dc98e4597f86e8bb",
+      "icon": "builtin:netease"
     },
     {
       "id": "org.melox.qishui",
@@ -71,7 +78,8 @@
       "sha256": "850e65e20bfde1267bbf71114e7aea816ac1c124469aeda0dcd68ec46d3397b7",
       "bytes": 12099,
       "note": "游客搜索可能不可用",
-      "source": "https://github.com/MeloX-Third/melox-qishui/tree/955bd89cfcb1efaf8a6cec6a3b1abd65da588a95"
+      "source": "https://github.com/MeloX-Third/melox-qishui/tree/955bd89cfcb1efaf8a6cec6a3b1abd65da588a95",
+      "icon": "builtin:qishui"
     },
     {
       "id": "org.melox.qqmusic",
@@ -80,7 +88,8 @@
       "sha256": "104ab83d46397028a228e525219e343c7c786fbd37a7bb3af9e96e6d0af796ce",
       "bytes": 27647,
       "note": "游客搜索可能受平台限制",
-      "source": "https://github.com/MeloX-Third/melox-qqmusic/tree/981b6e83dcb7c75cd2488cceee115caad94f2c1d"
+      "source": "https://github.com/MeloX-Third/melox-qqmusic/tree/981b6e83dcb7c75cd2488cceee115caad94f2c1d",
+      "icon": "builtin:qqmusic"
     },
     {
       "id": "org.melox.spotify",
@@ -89,7 +98,8 @@
       "sha256": "49081a4f8b95350ab78d006d1c39a2a8dc83ff710ec46d317f7da8f6f2ceec5e",
       "bytes": 7953,
       "note": "需要 Spotify 账号，播放依赖宿主支持",
-      "source": "https://github.com/MeloX-Third/melox-spotify/tree/1951e9caca536fb7898660da11d42c155f899628"
+      "source": "https://github.com/MeloX-Third/melox-spotify/tree/1951e9caca536fb7898660da11d42c155f899628",
+      "icon": "builtin:spotify"
     },
     {
       "id": "org.melox.youtube-music",
@@ -98,7 +108,8 @@
       "sha256": "4c27b0187235127b1ebc72da5b5f113a8ea81f0f5fa3124efb522f15b9f088c5",
       "bytes": 8336,
       "note": "支持目录搜索，暂不提供独立播放",
-      "source": "https://github.com/MeloX-Third/melox-youtube-music/tree/fafa7e8239968c46419d0473cd16f33356d32928"
+      "source": "https://github.com/MeloX-Third/melox-youtube-music/tree/fafa7e8239968c46419d0473cd16f33356d32928",
+      "icon": "builtin:youtube-music"
     }
   ]
 }
